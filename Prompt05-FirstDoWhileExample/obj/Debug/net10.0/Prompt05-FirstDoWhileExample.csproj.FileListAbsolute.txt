@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\bin\Debug\net10.0\Prompt05-FirstDoWhileExample.exe
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\bin\Debug\net10.0\Prompt05-FirstDoWhileExample.deps.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\bin\Debug\net10.0\Prompt05-FirstDoWhileExample.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\bin\Debug\net10.0\Prompt05-FirstDoWhileExample.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\bin\Debug\net10.0\Prompt05-FirstDoWhileExample.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\obj\Debug\net10.0\Prompt05-FirstDoWhileExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\obj\Debug\net10.0\Prompt05-FirstDoWhileExample.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\obj\Debug\net10.0\Prompt05-FirstDoWhileExample.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\obj\Debug\net10.0\Prompt05-FirstDoWhileExample.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\obj\Debug\net10.0\Prompt05-FirstDoWhileExample.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\obj\Debug\net10.0\refint\Prompt05-FirstDoWhileExample.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\obj\Debug\net10.0\Prompt05-FirstDoWhileExample.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\obj\Debug\net10.0\Prompt05-FirstDoWhileExample.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt05-FirstDoWhileExample\obj\Debug\net10.0\ref\Prompt05-FirstDoWhileExample.dll

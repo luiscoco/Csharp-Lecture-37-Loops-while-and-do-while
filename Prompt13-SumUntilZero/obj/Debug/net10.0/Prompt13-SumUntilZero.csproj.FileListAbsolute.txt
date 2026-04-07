@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\bin\Debug\net10.0\Prompt13-SumUntilZero.exe
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\bin\Debug\net10.0\Prompt13-SumUntilZero.deps.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\bin\Debug\net10.0\Prompt13-SumUntilZero.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\bin\Debug\net10.0\Prompt13-SumUntilZero.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\bin\Debug\net10.0\Prompt13-SumUntilZero.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\obj\Debug\net10.0\Prompt13-SumUntilZero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\obj\Debug\net10.0\Prompt13-SumUntilZero.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\obj\Debug\net10.0\Prompt13-SumUntilZero.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\obj\Debug\net10.0\Prompt13-SumUntilZero.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\obj\Debug\net10.0\Prompt13-SumUntilZero.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\obj\Debug\net10.0\refint\Prompt13-SumUntilZero.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\obj\Debug\net10.0\Prompt13-SumUntilZero.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\obj\Debug\net10.0\Prompt13-SumUntilZero.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt13-SumUntilZero\obj\Debug\net10.0\ref\Prompt13-SumUntilZero.dll

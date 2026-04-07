@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prompt02-CountdownLoop/1.0.0": {
+        "runtime": {
+          "Prompt02-CountdownLoop.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prompt02-CountdownLoop/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

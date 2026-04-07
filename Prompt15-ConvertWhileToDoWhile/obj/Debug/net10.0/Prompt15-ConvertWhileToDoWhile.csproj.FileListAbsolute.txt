@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\bin\Debug\net10.0\Prompt15-ConvertWhileToDoWhile.exe
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\bin\Debug\net10.0\Prompt15-ConvertWhileToDoWhile.deps.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\bin\Debug\net10.0\Prompt15-ConvertWhileToDoWhile.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\bin\Debug\net10.0\Prompt15-ConvertWhileToDoWhile.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\bin\Debug\net10.0\Prompt15-ConvertWhileToDoWhile.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\obj\Debug\net10.0\Prompt15-ConvertWhileToDoWhile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\obj\Debug\net10.0\Prompt15-ConvertWhileToDoWhile.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\obj\Debug\net10.0\Prompt15-ConvertWhileToDoWhile.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\obj\Debug\net10.0\Prompt15-ConvertWhileToDoWhile.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\obj\Debug\net10.0\Prompt15-ConvertWhileToDoWhile.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\obj\Debug\net10.0\refint\Prompt15-ConvertWhileToDoWhile.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\obj\Debug\net10.0\Prompt15-ConvertWhileToDoWhile.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\obj\Debug\net10.0\Prompt15-ConvertWhileToDoWhile.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt15-ConvertWhileToDoWhile\obj\Debug\net10.0\ref\Prompt15-ConvertWhileToDoWhile.dll

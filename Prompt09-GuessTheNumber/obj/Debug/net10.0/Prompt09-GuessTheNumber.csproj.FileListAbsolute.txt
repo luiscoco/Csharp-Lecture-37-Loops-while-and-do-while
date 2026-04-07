@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\bin\Debug\net10.0\Prompt09-GuessTheNumber.exe
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\bin\Debug\net10.0\Prompt09-GuessTheNumber.deps.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\bin\Debug\net10.0\Prompt09-GuessTheNumber.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\bin\Debug\net10.0\Prompt09-GuessTheNumber.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\bin\Debug\net10.0\Prompt09-GuessTheNumber.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\obj\Debug\net10.0\Prompt09-GuessTheNumber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\obj\Debug\net10.0\Prompt09-GuessTheNumber.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\obj\Debug\net10.0\Prompt09-GuessTheNumber.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\obj\Debug\net10.0\Prompt09-GuessTheNumber.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\obj\Debug\net10.0\Prompt09-GuessTheNumber.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\obj\Debug\net10.0\refint\Prompt09-GuessTheNumber.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\obj\Debug\net10.0\Prompt09-GuessTheNumber.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\obj\Debug\net10.0\Prompt09-GuessTheNumber.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt09-GuessTheNumber\obj\Debug\net10.0\ref\Prompt09-GuessTheNumber.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prompt15-ConvertWhileToDoWhile/1.0.0": {
+        "runtime": {
+          "Prompt15-ConvertWhileToDoWhile.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prompt15-ConvertWhileToDoWhile/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\bin\Debug\net10.0\Prompt11-MultiplicationTable.exe
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\bin\Debug\net10.0\Prompt11-MultiplicationTable.deps.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\bin\Debug\net10.0\Prompt11-MultiplicationTable.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\bin\Debug\net10.0\Prompt11-MultiplicationTable.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\bin\Debug\net10.0\Prompt11-MultiplicationTable.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\obj\Debug\net10.0\Prompt11-MultiplicationTable.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\obj\Debug\net10.0\Prompt11-MultiplicationTable.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\obj\Debug\net10.0\Prompt11-MultiplicationTable.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\obj\Debug\net10.0\Prompt11-MultiplicationTable.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\obj\Debug\net10.0\Prompt11-MultiplicationTable.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\obj\Debug\net10.0\refint\Prompt11-MultiplicationTable.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\obj\Debug\net10.0\Prompt11-MultiplicationTable.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\obj\Debug\net10.0\Prompt11-MultiplicationTable.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt11-MultiplicationTable\obj\Debug\net10.0\ref\Prompt11-MultiplicationTable.dll

@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\bin\Debug\net10.0\Prompt14-MenuWithValidation.exe
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\bin\Debug\net10.0\Prompt14-MenuWithValidation.deps.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\bin\Debug\net10.0\Prompt14-MenuWithValidation.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\bin\Debug\net10.0\Prompt14-MenuWithValidation.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\bin\Debug\net10.0\Prompt14-MenuWithValidation.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\obj\Debug\net10.0\Prompt14-MenuWithValidation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\obj\Debug\net10.0\Prompt14-MenuWithValidation.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\obj\Debug\net10.0\Prompt14-MenuWithValidation.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\obj\Debug\net10.0\Prompt14-MenuWithValidation.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\obj\Debug\net10.0\Prompt14-MenuWithValidation.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\obj\Debug\net10.0\refint\Prompt14-MenuWithValidation.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\obj\Debug\net10.0\Prompt14-MenuWithValidation.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\obj\Debug\net10.0\Prompt14-MenuWithValidation.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt14-MenuWithValidation\obj\Debug\net10.0\ref\Prompt14-MenuWithValidation.dll

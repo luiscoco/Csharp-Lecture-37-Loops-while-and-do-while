@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\bin\Debug\net10.0\Prompt06-WhileVsDoWhileComparison.exe
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\bin\Debug\net10.0\Prompt06-WhileVsDoWhileComparison.deps.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\bin\Debug\net10.0\Prompt06-WhileVsDoWhileComparison.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\bin\Debug\net10.0\Prompt06-WhileVsDoWhileComparison.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\bin\Debug\net10.0\Prompt06-WhileVsDoWhileComparison.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\obj\Debug\net10.0\Prompt06-WhileVsDoWhileComparison.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\obj\Debug\net10.0\Prompt06-WhileVsDoWhileComparison.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\obj\Debug\net10.0\Prompt06-WhileVsDoWhileComparison.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\obj\Debug\net10.0\Prompt06-WhileVsDoWhileComparison.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\obj\Debug\net10.0\Prompt06-WhileVsDoWhileComparison.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\obj\Debug\net10.0\refint\Prompt06-WhileVsDoWhileComparison.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\obj\Debug\net10.0\Prompt06-WhileVsDoWhileComparison.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\obj\Debug\net10.0\Prompt06-WhileVsDoWhileComparison.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt06-WhileVsDoWhileComparison\obj\Debug\net10.0\ref\Prompt06-WhileVsDoWhileComparison.dll

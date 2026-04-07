@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\bin\Debug\net10.0\Prompt12-ExplainLoopsInComments.exe
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\bin\Debug\net10.0\Prompt12-ExplainLoopsInComments.deps.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\bin\Debug\net10.0\Prompt12-ExplainLoopsInComments.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\bin\Debug\net10.0\Prompt12-ExplainLoopsInComments.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\bin\Debug\net10.0\Prompt12-ExplainLoopsInComments.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\obj\Debug\net10.0\Prompt12-ExplainLoopsInComments.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\obj\Debug\net10.0\Prompt12-ExplainLoopsInComments.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\obj\Debug\net10.0\Prompt12-ExplainLoopsInComments.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\obj\Debug\net10.0\Prompt12-ExplainLoopsInComments.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\obj\Debug\net10.0\Prompt12-ExplainLoopsInComments.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\obj\Debug\net10.0\refint\Prompt12-ExplainLoopsInComments.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\obj\Debug\net10.0\Prompt12-ExplainLoopsInComments.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\obj\Debug\net10.0\Prompt12-ExplainLoopsInComments.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt12-ExplainLoopsInComments\obj\Debug\net10.0\ref\Prompt12-ExplainLoopsInComments.dll

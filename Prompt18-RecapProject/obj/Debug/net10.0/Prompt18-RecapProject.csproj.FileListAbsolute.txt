@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\bin\Debug\net10.0\Prompt18-RecapProject.exe
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\bin\Debug\net10.0\Prompt18-RecapProject.deps.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\bin\Debug\net10.0\Prompt18-RecapProject.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\bin\Debug\net10.0\Prompt18-RecapProject.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\bin\Debug\net10.0\Prompt18-RecapProject.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\obj\Debug\net10.0\Prompt18-RecapProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\obj\Debug\net10.0\Prompt18-RecapProject.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\obj\Debug\net10.0\Prompt18-RecapProject.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\obj\Debug\net10.0\Prompt18-RecapProject.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\obj\Debug\net10.0\Prompt18-RecapProject.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\obj\Debug\net10.0\refint\Prompt18-RecapProject.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\obj\Debug\net10.0\Prompt18-RecapProject.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\obj\Debug\net10.0\Prompt18-RecapProject.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt18-RecapProject\obj\Debug\net10.0\ref\Prompt18-RecapProject.dll

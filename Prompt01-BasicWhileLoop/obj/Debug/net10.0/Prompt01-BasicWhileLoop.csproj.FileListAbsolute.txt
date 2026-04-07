@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\bin\Debug\net10.0\Prompt01-BasicWhileLoop.exe
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\bin\Debug\net10.0\Prompt01-BasicWhileLoop.deps.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\bin\Debug\net10.0\Prompt01-BasicWhileLoop.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\bin\Debug\net10.0\Prompt01-BasicWhileLoop.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\bin\Debug\net10.0\Prompt01-BasicWhileLoop.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\obj\Debug\net10.0\Prompt01-BasicWhileLoop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\obj\Debug\net10.0\Prompt01-BasicWhileLoop.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\obj\Debug\net10.0\Prompt01-BasicWhileLoop.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\obj\Debug\net10.0\Prompt01-BasicWhileLoop.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\obj\Debug\net10.0\Prompt01-BasicWhileLoop.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\obj\Debug\net10.0\refint\Prompt01-BasicWhileLoop.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\obj\Debug\net10.0\Prompt01-BasicWhileLoop.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\obj\Debug\net10.0\Prompt01-BasicWhileLoop.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt01-BasicWhileLoop\obj\Debug\net10.0\ref\Prompt01-BasicWhileLoop.dll

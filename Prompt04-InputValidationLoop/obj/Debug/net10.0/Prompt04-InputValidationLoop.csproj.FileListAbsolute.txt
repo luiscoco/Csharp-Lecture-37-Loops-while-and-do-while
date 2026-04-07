@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\bin\Debug\net10.0\Prompt04-InputValidationLoop.exe
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\bin\Debug\net10.0\Prompt04-InputValidationLoop.deps.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\bin\Debug\net10.0\Prompt04-InputValidationLoop.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\bin\Debug\net10.0\Prompt04-InputValidationLoop.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\bin\Debug\net10.0\Prompt04-InputValidationLoop.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\obj\Debug\net10.0\Prompt04-InputValidationLoop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\obj\Debug\net10.0\Prompt04-InputValidationLoop.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\obj\Debug\net10.0\Prompt04-InputValidationLoop.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\obj\Debug\net10.0\Prompt04-InputValidationLoop.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\obj\Debug\net10.0\Prompt04-InputValidationLoop.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\obj\Debug\net10.0\refint\Prompt04-InputValidationLoop.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\obj\Debug\net10.0\Prompt04-InputValidationLoop.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\obj\Debug\net10.0\Prompt04-InputValidationLoop.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt04-InputValidationLoop\obj\Debug\net10.0\ref\Prompt04-InputValidationLoop.dll

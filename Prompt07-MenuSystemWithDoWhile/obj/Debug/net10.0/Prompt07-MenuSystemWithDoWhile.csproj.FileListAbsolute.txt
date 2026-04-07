@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\bin\Debug\net10.0\Prompt07-MenuSystemWithDoWhile.exe
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\bin\Debug\net10.0\Prompt07-MenuSystemWithDoWhile.deps.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\bin\Debug\net10.0\Prompt07-MenuSystemWithDoWhile.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\bin\Debug\net10.0\Prompt07-MenuSystemWithDoWhile.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\bin\Debug\net10.0\Prompt07-MenuSystemWithDoWhile.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\obj\Debug\net10.0\Prompt07-MenuSystemWithDoWhile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\obj\Debug\net10.0\Prompt07-MenuSystemWithDoWhile.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\obj\Debug\net10.0\Prompt07-MenuSystemWithDoWhile.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\obj\Debug\net10.0\Prompt07-MenuSystemWithDoWhile.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\obj\Debug\net10.0\Prompt07-MenuSystemWithDoWhile.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\obj\Debug\net10.0\refint\Prompt07-MenuSystemWithDoWhile.dll
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\obj\Debug\net10.0\Prompt07-MenuSystemWithDoWhile.pdb
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\obj\Debug\net10.0\Prompt07-MenuSystemWithDoWhile.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 37 Loops while and do-while\Prompt07-MenuSystemWithDoWhile\obj\Debug\net10.0\ref\Prompt07-MenuSystemWithDoWhile.dll
